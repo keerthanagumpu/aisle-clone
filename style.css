@@ -1,0 +1,569 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f6f4;
+  color: #000;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 60px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.heart {
+  color: #d94b7d;
+  margin-right: 4px;
+}
+
+nav a {
+  margin-left: 40px;
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+}
+
+/* HERO SECTION */
+.hero {
+  min-height: 80vh;  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 64px;
+  line-height: 1.2;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.highlight {
+  color: #9a3d6f;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.btn {
+  width: 260px;
+  padding: 16px 0;
+  border-radius: 40px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  background: #9a3d6f;
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* SCROLL PLACEHOLDER */
+.spacer {
+  height: 120vh; 
+}
+/* APP SHOWCASE SECTION */
+
+.app-showcase {
+  background: #f7f6f4;
+  padding: 120px 0;
+  overflow: hidden;
+}
+
+.showcase-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  align-items: center;
+  gap: 40px;
+  padding: 0 40px;
+}
+
+/* PHONE STYLES */
+.app-showcase img {
+  width: 100%;
+  max-width: 160px;
+  display: block;
+  border-radius: 28px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* LEFT & RIGHT PHONES */
+.phones {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.phones-left {
+  align-items: flex-end;
+}
+
+.phones-right {
+  align-items: flex-start;
+}
+
+/* CENTER PHONE */
+.phone-center {
+  display: flex;
+  justify-content: center;
+}
+
+.phone-center video {
+  width: 100%;
+  max-width: 240px;   
+  border-radius: 28px;
+  transform: scale(1);
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.35);
+  display: block;
+}
+
+
+@media (max-width: 1024px) {
+  .showcase-wrapper {
+    grid-template-columns: 1fr;
+    gap: 80px;
+  }
+
+  .phones-left,
+  .phones-right {
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .phone-center img {
+    max-width: 240px;
+  }
+}
+
+@media (max-width: 600px) {
+  .app-showcase {
+    padding: 80px 0;
+  }
+
+  .phones img {
+    max-width: 180px;
+  }
+
+  .phone-center img {
+    max-width: 220px;
+  }
+}
+
+/* BRANDS SECTION */
+.brands-section {
+  padding: 140px 24px 160px;
+  background-color: #faf9f7;
+}
+
+.brands-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.brands-heading {
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #000;
+  margin-bottom: 120px;
+}
+
+.brands-subheading {
+  font-size: 40px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 64px;
+}
+
+.brands-logos {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.brand-card {
+  width: 120px;
+  height: 120px;
+  background-color: #ffffff;
+  border-radius: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-card img {
+  max-width: 60%;
+  max-height: 60%;
+}
+
+/* SLIDESHOW SECTION */
+
+.story-slider {
+  padding: 60px 0;
+  background: #f6f5f3;
+  display: flex;
+  justify-content: center;
+}
+
+.slider-container {
+  position: relative;
+  width: 70%;
+  background: #fff;
+  border-radius: 24px;
+  padding: 40px;
+  overflow: hidden;
+}
+
+.slide {
+  display: none;
+  align-items: center;
+  gap: 40px;
+}
+
+.slide.active {
+  display: flex;
+}
+
+.slide-image img {
+  width: 280px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.slide-content {
+  flex: 1;
+}
+
+.quote {
+  font-size: 80px;
+  color: #ddd;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.slide-content h3 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.slide-content a {
+  color: #000;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+/* Navigation buttons */
+.nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.prev {
+  left: 20px;
+}
+
+.next {
+  right: 20px;
+}
+
+/* Dots */
+.dots {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: #ccc;
+  border-radius: 50%;
+  margin: 0 6px;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #000;
+}
+
+/* SLIDESHOW SECTION ENDS */
+
+/* MEET OUR CREW SECTION */
+
+.crew-single {
+  padding: 90px 6vw;
+  background-color: #f6f5f3;
+}
+
+/* Heading */
+.crew-single__title {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 600;
+  color: #2b2b2b;
+  margin-bottom: 56px;
+}
+
+/* Image container */
+.crew-single__image-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+/* Image */
+.crew-single__image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+
+@media (max-width: 1024px) {
+  .crew-single {
+    padding: 70px 5vw;
+  }
+
+  .crew-single__title {
+    font-size: 40px;
+    margin-bottom: 44px;
+  }
+}
+
+@media (max-width: 768px) {
+  .crew-single__title {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 480px) {
+  .crew-single {
+    padding: 60px 4vw;
+  }
+
+  .crew-single__title {
+    font-size: 28px;
+    margin-bottom: 32px;
+  }
+}
+
+/* Join Our Team Section */
+
+.join-team {
+  padding: 120px 6vw 80px;
+  background-color: #f6f5f3;
+  text-align: center;
+}
+
+/* Content wrapper */
+.join-team__content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Heading */
+.join-team h2 {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 36px;
+  color: #000;
+}
+
+/* CTA Button */
+.join-team__btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background-color: #8c2f63;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-bottom: 60px;
+}
+
+.join-team__btn:hover {
+  opacity: 0.9;
+}
+
+/* Sub text */
+.join-team__sub {
+  font-size: 14px;
+  color: #b5b5b5;
+  margin-bottom: 30px;
+}
+
+/* Logos row */
+.join-team__logos {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+/* Logo */
+.join-team__logos img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+
+@media (max-width: 768px) {
+  .join-team {
+    padding: 90px 5vw 60px;
+  }
+
+  .join-team h2 {
+    font-size: 44px;
+  }
+
+  .join-team__logos {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .join-team h2 {
+    font-size: 34px;
+  }
+
+  .join-team__btn {
+    padding: 12px 22px;
+    font-size: 14px;
+  }
+}
+
+/* FINAL FOOTER */
+
+.aisle-footer {
+  background-color: #f6f5f3;
+  padding: 48px 6vw 32px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+.aisle-footer__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Social icons */
+.aisle-footer__socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 28px;
+}
+
+.aisle-footer__socials img {
+  width: 14px;
+  height: 14px;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+
+.aisle-footer__socials a:hover img {
+  opacity: 1;
+}
+
+/* Divider */
+.aisle-footer__divider {
+  width: 100%;
+  height: 1px;
+  background-color: #e1e1e1;
+  margin-bottom: 22px;
+}
+
+/* Bottom content */
+.aisle-footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.aisle-footer__copyright {
+  font-size: 14px;
+  color: #6b6b6b;
+}
+
+/* Footer links */
+.aisle-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.aisle-footer__links a {
+  font-size: 11.5px;
+  color: #6b6b6b;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.aisle-footer__links a:hover {
+  color: #000;
+}
+
+
+@media (max-width: 768px) {
+  .aisle-footer__bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .aisle-footer__links {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .aisle-footer {
+    padding: 36px 5vw 28px;
+  }
+
+  .aisle-footer__links {
+    gap: 12px;
+  }
+}
